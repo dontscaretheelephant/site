@@ -17,6 +17,7 @@ h2{font-size:1.2rem;margin-top:28px}a{color:inherit}
     posthog.init('phc_xsXeEH6XwgwySGDdhnrZq6JvXH9fwW5XM2bVcWD7rJe8', {
         api_host: 'https://us.i.posthog.com',
         defaults: '2026-08-30',
+        cookieless_mode: 'always',
         person_profiles: 'identified_only', // or 'always' to create profiles for anonymous users as well
     })
 </script>
@@ -30,7 +31,7 @@ h2{font-size:1.2rem;margin-top:28px}a{color:inherit}
 <h2>What is collected</h2>
 <ul>
 <li><b>Your email address</b>, only if you sign up. It is stored with Kit, the email service, which also records where you signed up from and whether emails are opened and links clicked.</li>
-<li><b>How the site is used</b>, through PostHog analytics: pages and slides viewed, clicks and downloads, your device and browser, IP address, approximate location, the page that sent you here, and technical errors and performance. PostHog uses cookies and similar browser storage.</li>
+<li><b>How the site is used</b>, through PostHog analytics: pages and slides viewed, clicks and downloads, your device and browser, IP address, the page that sent you here, and technical errors and performance. It is set up not to use cookies or browser storage.</li>
 <li><b>Anything you write to me</b> by email.</li>
 </ul>
 <p>The site is hosted on GitHub Pages and loads fonts from Google, so those companies receive technical details such as your IP address.</p>
@@ -40,7 +41,6 @@ h2{font-size:1.2rem;margin-top:28px}a{color:inherit}
 <ul>
 <li>Unsubscribe with the link in any email.</li>
 <li>Ask to see, correct or delete your information by writing to <a href="mailto:hello@dontscaretheelephant.com">hello@dontscaretheelephant.com</a>.</li>
-<li>Block or clear cookies in your browser. You can still read the site and get the cheat sheet.</li>
 </ul>
 <p>The site does not currently respond to browser "Do Not Track" signals. PostHog collects the usage information described above on this site; I do not run advertising trackers.</p>
 <h2>Children</h2>
